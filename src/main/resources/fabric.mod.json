@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "autopvp",
+	"version": "${version}",
+	"name": "AutoPvP",
+	"description": "Client-side combat assistant that plays PvP for you: legit reach, human-like aim, totem/shield/mace/wind-charge/potion/XP logic. No mixins, so it stays compatible with other mods.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.autopvp.AutoPvpMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
